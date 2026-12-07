@@ -34,7 +34,7 @@ updates:
     # Overrides default major/minor/patch labels
     labels:
       - "dependencies"
-    # Allow up to 3 open pull requests for pip dependencies
+    # Allow up to 3 open pull requests for Terraform module and provider updates
     open-pull-requests-limit: 3
 
   - package-ecosystem: "terraform" # See documentation for possible values
@@ -51,7 +51,7 @@ updates:
     # Overrides default major/minor/patch labels
     labels:
       - "dependencies"
-    # Allow up to 3 open pull requests for pip dependencies
+    # Allow up to 3 open pull requests for Terraform module and provider updates
     open-pull-requests-limit: 3
 
   - package-ecosystem: "terraform" # See documentation for possible values
@@ -68,7 +68,7 @@ updates:
     # Overrides default major/minor/patch labels
     labels:
       - "dependencies"
-    # Allow up to 3 open pull requests for pip dependencies
+    # Allow up to 3 open pull requests for Terraform module and provider updates
     open-pull-requests-limit: 3
 
   - package-ecosystem: "terraform" # See documentation for possible values
@@ -85,7 +85,7 @@ updates:
     # Overrides default major/minor/patch labels
     labels:
       - "dependencies"
-    # Allow up to 3 open pull requests for pip dependencies
+    # Allow up to 3 open pull requests for Terraform module and provider updates
     open-pull-requests-limit: 3
 
   - package-ecosystem: "terraform" # See documentation for possible values
@@ -102,5 +102,5 @@ updates:
     # Overrides default major/minor/patch labels
     labels:
       - "dependencies"
-    # Allow up to 3 open pull requests for pip dependencies
+    # Allow up to 3 open pull requests for Terraform module and provider updates
     open-pull-requests-limit: 3
